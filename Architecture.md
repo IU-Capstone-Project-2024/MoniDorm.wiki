@@ -10,3 +10,6 @@ The system architecture for the infrastructure of our project
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
+# Telegram Bot FSA Schema
+
+![bot-dialogue-fsa](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/6ae35d34-35a8-4e76-a6e6-1bff7d61e122)
