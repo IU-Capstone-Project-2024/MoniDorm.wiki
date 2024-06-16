@@ -24,3 +24,8 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 # Telegram Bot FSA Schema
 
 ![bot-dialogue-fsa](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/6ae35d34-35a8-4e76-a6e6-1bff7d61e122)
+
+# PostgreSQL Database Schema
+
+![image](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/b2e6fd37-a214-426b-8e4f-9ec24de85d74)
+
