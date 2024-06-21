@@ -29,3 +29,24 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 ![image](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/b2e6fd37-a214-426b-8e4f-9ec24de85d74)
 
+# Architecture of notification system
+
+### Relevant properly to the Grafana for now. It seems, that admin panel will have the same flow
+
+![notification_system](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/95234842/61a31ec7-6056-457f-ab81-a625afa2e3c0)
+
+#### API-SERVER --> telegram bot server:
+
+Notify Request:
+
+```json
+{[
+  {
+    "placement": "...",
+    "category": "...",
+    "failure_date": "...",
+    "description": "..." (optional)
+  },
+  ...
+]}
+```
