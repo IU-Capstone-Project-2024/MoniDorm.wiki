@@ -26,6 +26,11 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
+## Version 1.4 (23.06.2024)
+[contract.json](https://github.com/user-attachments/files/15942003/contract.json)
+
+To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
+
 # Telegram Bot FSA Schema
 
 ![bot-dialogue-fsa](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/6ae35d34-35a8-4e76-a6e6-1bff7d61e122)
