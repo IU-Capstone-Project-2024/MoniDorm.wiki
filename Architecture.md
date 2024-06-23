@@ -1,7 +1,7 @@
 The system architecture for the infrastructure of our project
 
 # Backend System Architecture
-## ~~Version 1.0~~ (06.06.2024)
+## ~~Version 1.0 (06.06.2024)~~
 ![backend_architecture drawio](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/1a236088-c4b3-4f17-83fe-3943752ef468)
 
 ## Version 2.0 (23.06.2024)
@@ -9,27 +9,27 @@ The system architecture for the infrastructure of our project
 
 # API (REST Contract)
 
-## ~~Version 1.0~~ (11.06.2024)
+## ~~Version 1.0 (11.06.2024)~~
 [contract-1.0.json](https://github.com/user-attachments/files/15793658/contract-1.0.json)
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
-## ~~Version 1.1~~ (11.06.2024)
+## ~~Version 1.1 (11.06.2024)~~
 [contract.json](https://github.com/user-attachments/files/15827844/contract.json)
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
-## ~~Version 1.2~~ (11.06.2024)
+## ~~Version 1.2 (11.06.2024)~~
 [contract.json](https://github.com/user-attachments/files/15838726/contract.json)
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
-## ~~Version 1.3~~ (21.06.2024)
+## ~~Version 1.3 (21.06.2024)~~
 [contract.json](https://github.com/user-attachments/files/15931157/contract.json)
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
-## ~~Version 1.4~~ (23.06.2024)
+## Version 1.4 (23.06.2024)
 [contract.json](https://github.com/user-attachments/files/15942003/contract.json)
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
