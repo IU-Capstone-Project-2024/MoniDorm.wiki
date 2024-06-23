@@ -5,7 +5,7 @@ The system architecture for the infrastructure of our project
 ![backend_architecture drawio](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/1a236088-c4b3-4f17-83fe-3943752ef468)
 
 ## Version 2.0 (23.06.2024)
-![backend drawio (1)](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/95234842/e35328dd-1b79-4b39-bb6c-60a4c92cdc03)
+![backend drawio (2)](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/95234842/c4f1d432-37b2-4b70-9134-00db2b74e82f)
 
 # API (REST Contract)
 
@@ -48,7 +48,7 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 ![notification_system](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/95234842/61a31ec7-6056-457f-ab81-a625afa2e3c0)
 
-#### ~~API-SERVER --> telegram bot server:~~ (Deprecated since 23.06.2024)
+#### API-SERVER --> telegram bot server:
 
 Notify Request:
 
