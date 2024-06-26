@@ -34,6 +34,13 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
+# API (Telegram Bot Web-Server API Contract)
+
+## Version 1.0 (26.06.2024)
+[openapi3_0.json](https://github.com/user-attachments/files/15992041/openapi3_0.json)
+
+To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
+
 # Telegram Bot FSA Schema
 
 ![bot-dialogue-fsa](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/6ae35d34-35a8-4e76-a6e6-1bff7d61e122)
