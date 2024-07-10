@@ -54,6 +54,9 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 ![image](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/60219583/b2e6fd37-a214-426b-8e4f-9ec24de85d74)
 
+![image](https://github.com/IU-Capstone-Project-2024/MoniDorm/assets/95234842/2b791add-59bd-4025-895b-1e5a486f35de)
+
+
 # ~~Architecture of notification system~~ (Deprecated since 23.06.2024)
 
 ### Relevant properly to the Grafana for now. It seems, that admin panel will have the same flow
