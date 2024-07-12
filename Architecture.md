@@ -39,6 +39,11 @@ To the proper usage, upload the file to the next resource: https://editor-next.s
 
 To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
 
+## Version 2.1 (13.07.2024)
+[contract.json](https://github.com/user-attachments/files/16199848/contract.json)
+
+To the proper usage, upload the file to the next resource: https://editor-next.swagger.io/
+
 # API (Telegram Bot Web-Server API Contract)
 
 ## Version 1.0 (26.06.2024)
